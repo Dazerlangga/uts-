@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Organizer</title>
+
+    <!-- LINK CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <h1>Event Organizer</h1>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Layanan</a></li>
+                <li><a href="#">Daftar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+     <!-- HOME / HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h2>Wujudkan Event Impian Anda 🎉</h2>
+        <p>
+            Kami adalah Event Organizer profesional yang siap membantu Anda 
+            menyelenggarakan berbagai acara mulai dari wedding, seminar, 
+            hingga konser dengan pelayanan terbaik dan penuh kreativitas.
+        </p>
+        <button>Mulai Sekarang</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="suasana-festival-pasar-malam-kota-dengan-siluet-orang-orang-lampu-lampu-yang-hidup-suasana-perkotaan-latar-belakang-berwarna-warni-kios-kios-jalanan-pertemuan-sosial_48369-50927.avif" alt="Event">
+    </div>
+</section>
+    <main>
+
+        <!-- SECTION CARD -->
+               <section>
+                    <h2>Layanan Kami</h2>
+                    <div class="card-container">
+
+                        <div class="card">
+                            <img src="pngtree-happy-wedding-with-flower-decoration-image_15714930.jpg" alt="Wedding">
+                            <h3>Wedding Organizer</h3>
+                            <p>Mewujudkan pernikahan impian Anda.</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="ad.jpg" alt="Seminar">
+                            <h3>Seminar & Workshop</h3>
+                            <p>Event edukatif yang profesional.</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="open-air-music-festival-stages-260nw-2421809137.webp" alt="Concert">
+                            <h3>Concert & Festival</h3>
+                            <p>Pengalaman hiburan terbaik.</p>
+                        </div>
+
+                    </div>
+                </section>
+          
+
+        <!-- FORM -->
+        <section>
+            <h2>Pendaftaran Peserta</h2>
+
+            <form id="formDaftar">
+                <div>
+                    <label>Nama</label>
+                    <input type="text" id="nama" required>
+                    <div class="error" id="errNama"></div>
+                </div>
+
+                <div>
+                    <label>Email</label>
+                    <input type="email" id="email" required>
+                    <div class="error" id="errEmail"></div>
+                </div>
+
+                <div>
+                    <label>Nomor Telepon</label>
+                    <input type="number" id="telepon" required>
+                    <div class="error" id="errTelepon"></div>
+                </div>
+
+                <div>
+                    <label>Jenis Event</label>
+                    <select id="event">
+                        <option value="">Pilih</option>
+                        <option>Wedding</option>
+                        <option>Seminar</option>
+                        <option>Concert</option>
+                    </select>
+                    <div class="error" id="errEvent"></div>
+                </div>
+
+                <div>
+                    <label>Jenis Kelamin</label><br>
+                    <input type="radio" name="jk" value="L"> Laki-laki
+                    <input type="radio" name="jk" value="P"> Perempuan
+                    <div class="error" id="errJK"></div>
+                </div>
+
+                <button type="submit">Daftar</button>
+            </form>
+        </section>
+
+        <!-- DYNAMIC LIST -->
+        <section>
+            <h2>Daftar Event</h2>
+
+            <input type="text" id="newItem" placeholder="Tambah event baru">
+            <button onclick="tambahItem()">Tambah</button>
+
+            <div id="list"></div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Event Organizer</p>
+    </footer>
+
+    <!-- LINK JS -->
+    <script src="script.js"></script>
+</body>
+</html><section>
+    <h2>Layanan Kami</h2>
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?wedding" alt="Wedding">
+            <h3>Wedding Organizer</h3>
+            <p>Paket lengkap untuk hari spesial Anda.</p>
+            <h4>Rp 25.000.000</h4>
+            <button onclick="pesan('Wedding Organizer')">Pesan</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?seminar" alt="Seminar">
+            <h3>Seminar & Workshop</h3>
+            <p>Acara profesional dan edukatif.</p>
+            <h4>Rp 20.000.000</h4>
+            <button onclick="pesan('Seminar & Workshop')">Pesan</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?concert" alt="Concert">
+            <h3>Concert & Festival</h3>
+            <p>Hiburan spektakuler dan meriah.</p>
+            <h4>Rp 50.000.000</h4>
+            <button onclick="pesan('Concert & Festival')">Pesan</button>
+        </div>
+
+    </div>
+</section>
